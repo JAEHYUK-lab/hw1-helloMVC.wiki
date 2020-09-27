@@ -4,6 +4,7 @@
 # DoRegister.java
 
 //registerForm.jsp에서 입력한 값을 받아온다.
+
 String id = request.getParameter("id");
 String password = request.getParameter("password");
 String name = request.getParameter("name");
